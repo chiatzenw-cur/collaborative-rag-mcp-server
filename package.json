@@ -1,0 +1,18 @@
+{
+  "name": "collaborative-rag-mcp-server",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server for collaborative RAG with multi-tenant support",
+  "main": "server.py",
+  "scripts": {
+    "start": "python server.py"
+  },
+  "keywords": ["mcp", "rag", "ai", "embeddings", "vector-search"],
+  "author": "Your Name",
+  "license": "MIT",
+  "mcp": {
+    "server": {
+      "name": "collaborative-rag",
+      "version": "1.0.0"
+    }
+  }
+}

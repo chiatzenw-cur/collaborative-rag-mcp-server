@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "collaborative-rag": {
+      "command": "python",
+      "args": ["server.py"],
+      "cwd": ".",
+      "env": {}
+    }
+  }
+}

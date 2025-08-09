@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "collaborative-rag": {
+      "command": "python",
+      "args": ["server.py"],
+      "cwd": "/absolute/path/to/collaborative-rag-mcp-server",
+      "env": {
+        "OPENAI_API_KEY": "your_openai_api_key_here"
+      }
+    }
+  }
+}
